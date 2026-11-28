@@ -12,9 +12,9 @@
     {"week": 4, "title": "월간 보고 SQL 앱", "line": "매달 추출한 엑셀을 넣으면 정해 둔 질문의 답이 SQL과 함께 나옵니다",
      "judgment": "재문의는 비율(해지 36.0%)과 건수(요금 2,053건)를 같이 보기로 정했다. 고객 테이블에 문의를 조인할 때는 문의를 먼저 집계하고 customers를 다 남겨 50,000행이 예상과 같은지 맞췄다. 다음 달 파일에서는 기댓값 대신 정답 파일과 대조한다",
      "ai": ["Claude Code (MCP · 서브에이전트)", "BigQuery", "Gemini"], "url": "https://sql-window-brown.vercel.app/", "img": "img/w4.png"},
-    {"week": 5, "title": "지표 사전", "line": "",
-     "judgment": "",
-     "ai": [], "url": "https://metric-dictionary-gilt.vercel.app/", "img": "img/w5.PNG"}
+    {"week": 5, "title": "나의 지표사전", "line": "",
+     "judgment": "정의: 분모는 2024-07-01 이후 가입한 고객 중 첫 주문이 그 달에 있는 고객 수입니다. 이유: 이 지표가 재려는 것은 \"그 달 처음 산 고객이 30일 안에 다시 사는지\"입니다. 버린 정의: 2024-07 이전 주문만 잘라내고, 가입 시점은 보지 않기. 이유: 2024-07 이전 주문을 안 보니, 그 전부터 사던 기존 고객의 2024-07 이후 첫 주문이 \"첫 구매\"로 잡혔습니다.",
+     "ai": [], "url": "https://my-metrics-wheat.vercel.app/", "img": "img/w5.PNG"}
   ],
   "proposal": null
 }
