@@ -17,7 +17,10 @@
      "ai": [], "url": "https://my-metrics-wheat.vercel.app/", "img": "img/w5.PNG"},
     {"week": 6, "title": "PPT 양식 명세서 추출기", "line": "회사 PPT 양식(.pptx)을 올리면 슬라이드 크기·테마 색·글꼴·자리표시자 위치·꼬리말을 뽑아, 다른 LLM이 양식대로 장표를 만들 수 있는 마크다운 명세서로 내려 주는 도구입니다. 판정 대시보드: https://my-analytics-marketing-site.vercel.app/",
      "judgment": "명세서가 표 본문을 «채우기 없음, 글자 #14213D» 한 줄로 적어, 합계 행 · 권고 행의 채우기와 상태 열의 «미달» 갈색 · «초과» 파랑이 빠져 있었다. 명세서대로 만들면 권고안과 미달 표시가 사라져 임원이 결정할 근거가 안 보인다. 그래서 표는 행마다 채우기 · 셀 정렬 · 셀별 글자색을 적게 바꿨다",
-     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-topaz.vercel.app/", "img": "img/w6.png"}
+     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-topaz.vercel.app/", "img": "img/w6.png"},
+    {"week": 7, "title": "주간 리뷰 · AI 제안 대시보드", "line": "지난주 대응을 결과 보기 전에 적어 둔 합격선으로 채점하고, 12월 목표까지 모자란 금액을 메울 방안을 «대상 × 지난번 반응 비율 × 1인 구매액»으로 센 뒤, 대시보드 단추로 이 PC의 Claude Code에게 팀장용 제안을 받습니다. 승인하면 그날 숫자로 고정된 제안 대시보드가 열립니다. 주간 리뷰: https://my-analytics-site-smoky.vercel.app/review.html",
+     "judgment": "금액 1위 방안(배송 약속 문구, 계산상 최대 6,102만 원)은 지난번 일부에게 해 봤을 때 환불 비율도 같이 올라가서 주 방안에서 빼고, 2위인 리뷰 요약 노출(3,930만 원)을 고르게 규칙에 넣었다. 후보가 모두 확신하기 어려운 계산이라 승인한 계획은 «방문자 절반에게만 7일 먼저 해 보고 산 사람 비율과 환불 비율을 비교»로 정했다. 지난주에 합격선을 못 넘은 두 대응은 다시 고르지 않았다",
+     "ai": ["Claude Code (claude -p · 도구 끔)", "Playwright", "Vercel"], "url": "https://my-analytics-site-smoky.vercel.app/proposal/index.html", "img": "img/w7.png"}
   ],
   "proposal": null
 }
