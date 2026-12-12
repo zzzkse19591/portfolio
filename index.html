@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>포트폴리오</title>
 <meta name="description" content="AI와 함께 만든 데이터 도구들. 도구마다 내가 내린 판단이 하나씩 들어 있습니다.">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <main id="app">
@@ -13,9 +13,12 @@
     <div class="badge" id="owner"></div>
     <h1 id="headline"></h1>
     <p id="intro" class="muted"></p>
-    <nav class="jump"><a href="#cards">만든 것</a><a href="#proposal">제안</a></nav>
+    <div id="stats" class="stats"></div>
+    <div id="track" class="track" aria-label="주차 진행"></div>
+    <nav class="jump" id="jump" hidden><a href="#cards">만든 것</a><a href="#proposal" id="jump-proposal" hidden>제안</a></nav>
   </header>
 
+  <div class="section-title"><h2>만든 것</h2><span id="cards-count"></span></div>
   <section id="cards" class="cards"></section>
 
   <section id="proposal" class="proposal" hidden>
@@ -29,6 +32,6 @@
 
   <footer class="fineprint">모든 숫자는 만들어낸 통신사 데이터에서 나왔습니다. 실제 고객은 없습니다.</footer>
 </main>
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
